@@ -1,0 +1,72 @@
+# ============================================================
+# Large dataset folders — excluded from GitHub (too large)
+# ============================================================
+DETRAC/
+sentinel_dataset/
+hf_cache/
+.cache/
+
+# Pipeline output (generated artifacts)
+pipeline_output/
+output/
+runs/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# SQLite databases (generated)
+*.db
+*.sqlite
+*.sqlite3
+
+# EasyOCR model cache
+~/.EasyOCR/
+
+# Logs
+*.log
+logs/
